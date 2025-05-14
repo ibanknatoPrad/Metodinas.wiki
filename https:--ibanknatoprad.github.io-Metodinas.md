@@ -7,6 +7,9 @@ https://ibanknatoprad.github.io/Metodinas/
 
 [Metodinas-pvyn57784-bardesign.vercel.app](https://metodinas-pvyn57784-bardesign.vercel.app/)
 
+![image](https://github.com/user-attachments/assets/94481c0c-90ef-4a9c-bc93-6d432ae086e5)
+
+
 [Metodinas-9okzbgyic-bardesign.vercel.app](https://metodinas-9okzbgyic-bardesign.vercel.app/)
 
 ASL RE© 
